@@ -26,7 +26,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] ~~Rendsburg-Eckernförde~~ [Lukn]
 - [ ] Oberbergischer Kreis
 - [ ] Bergstraße
-- [ ] Gießen [Lukn]
+- [x] Gießen [Lukn]
 - [ ] Düren
 - [ ] Rosenheim
 - [ ] Hochsauerlandkreis
