@@ -51,7 +51,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Coesfeld
 - [ ] Fürstenfeldbruck
 - [ ] Diepholz
-- [ ] Bodenseekreis
+- [ ] Bodenseekreis [Lukn]
 - [ ] Rostock
 - [ ] Potsdam-Mittelmark
 - [ ] Harz
