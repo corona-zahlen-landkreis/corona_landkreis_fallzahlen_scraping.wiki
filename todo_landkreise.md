@@ -281,7 +281,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Göttingen
 - [ ] Hagen
 - [ ] Halle 
-- [ ] Hamburg
+- [ ] Hamburg @dadosch
 - [ ] Hamm
 - [ ] Hannover
 - [ ] Heidelberg
