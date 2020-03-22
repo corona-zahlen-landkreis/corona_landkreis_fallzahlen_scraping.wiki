@@ -12,7 +12,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [x] Saarbrücken, Regionalverband[FN 1]
 - [ ] Göttingen
 - [ ] Ennepe-Ruhr-Kreis
-- [ ] Minden-Lübbecke [Lukn, Update]
+- [x] Minden-Lübbecke [Lukn, Update]
 - [x] Soest
 - [ ] Viersen
 - [ ] Darmstadt-Dieburg
@@ -62,7 +62,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [x] Stade
 - [x] Westerwaldkreis
 - [ ] Ostholstein
-- [ ] Schleswig-Flensburg
+- [ ] Schleswig-Flensburg [Lukn]
 - [ ] Cuxhaven
 - [ ] Nordsachsen
 - [ ] Herzogtum Lauenburg
