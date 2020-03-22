@@ -12,7 +12,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [x] Saarbrücken, Regionalverband[FN 1]
 - [ ] Göttingen
 - [ ] Ennepe-Ruhr-Kreis
-- [ ] Minden-Lübbecke
+- [ ] Minden-Lübbecke [Lukn, Update]
 - [x] Soest
 - [ ] Viersen
 - [ ] Darmstadt-Dieburg
@@ -233,7 +233,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Sonneberg
 - [ ] Wittmund
 - [ ] Lüchow-Dannenberg
-- [ ] Freudenstadt [Lukn, update]
+- [ ] Freudenstadt
 
 
 # Kreisfreihe Städte
