@@ -62,8 +62,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [x] Stade
 - [x] Westerwaldkreis
 - [ ] Ostholstein
-- [ ] Schleswig-Flensburg [Lukn]
-- [ ] Cuxhaven
+- [ ] Schleswig-Flensburg
 - [ ] Nordsachsen
 - [ ] Herzogtum Lauenburg
 - [ ] Saarlouis
@@ -258,6 +257,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Chemnitz
 - [ ] Coburg
 - [ ] Cottbus
+- [ ] Cuxhaven [Lukn]
 - [ ] Darmstadt
 - [ ] Delmenhorst
 - [ ] Dessau-Roßlau
