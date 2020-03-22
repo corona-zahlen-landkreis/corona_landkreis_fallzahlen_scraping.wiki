@@ -257,7 +257,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Chemnitz
 - [ ] Coburg
 - [ ] Cottbus
-- [ ] Cuxhaven [Lukn]
+- [x] Cuxhaven [Lukn]
 - [ ] Darmstadt
 - [ ] Delmenhorst
 - [ ] Dessau-Roßlau
