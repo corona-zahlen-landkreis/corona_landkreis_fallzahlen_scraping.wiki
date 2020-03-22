@@ -22,7 +22,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Warendorf
 - [x] Hildesheim
 - [x] Segeberg
-- [ ] Groß-Gerau
+- [ ] Groß-Gerau [Lukn]
 - [ ] ~~Rendsburg-Eckernförde~~ [Lukn]
 - [ ] Oberbergischer Kreis
 - [ ] Bergstraße
