@@ -3,7 +3,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 # Landkreise
 
 - [ ] Hannover, Region[FN 1]
-- [ ] Mettmann
+- [ ] ~~Mettmann~~ [lowtraxx]
 - [ ] Steinfurt
 - [x] Gütersloh
 - [ ] Osnabrück
