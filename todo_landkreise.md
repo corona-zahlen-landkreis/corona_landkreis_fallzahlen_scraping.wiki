@@ -237,7 +237,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 
 # Kreisfreihe Städte
 
-- [ ] Aachen
+- [x] Aachen
 - [ ] Amberg
 - [ ] Ansbach
 - [ ] Aschaffenburg
