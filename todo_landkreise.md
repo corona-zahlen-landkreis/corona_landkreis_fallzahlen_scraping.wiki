@@ -59,7 +59,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Ludwigslust-Parchim
 - [ ] Oberhavel
 - [ ] Mainz-Bingen
-- [ ] Stade
+- [ ] Stade @dadosch
 - [x] Westerwaldkreis
 - [ ] Ostholstein
 - [ ] Schleswig-Flensburg
