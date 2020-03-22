@@ -233,6 +233,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Sonneberg
 - [ ] Wittmund
 - [ ] Lüchow-Dannenberg
+- [ ] Freudenstadt [Lukn, update]
 
 
 # Kreisfreihe Städte
