@@ -128,7 +128,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Olpe
 - [ ] Peine
 - [ ] Neumarkt in der Oberpfalz
-- [ ] Donau-Ries
+- [ ] ~~Donau-Ries~~ [lowtraxx]
 - [ ] Dithmarschen
 - [ ] Northeim
 - [ ] Bad Dürkheim
