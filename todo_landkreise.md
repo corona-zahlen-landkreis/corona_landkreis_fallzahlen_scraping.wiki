@@ -262,7 +262,7 @@ _Syntax: wenn jemand an einem scraper arbeitet, markiert der/die sich einfach hi
 - [ ] Delmenhorst
 - [ ] Dessau-Roßlau
 - [ ] Dortmund
-- [ ] Dresden @dadosch
+- [ ] Dresden (verwendet argcis, json)
 - [ ] Duisburg
 - [ ] Düsseldorf
 - [ ] Eisenach
